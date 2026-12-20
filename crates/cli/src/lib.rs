@@ -129,6 +129,7 @@ mod hostname;
 mod human;
 mod pattern;
 mod process;
+mod snippet;
 mod wtr;
 
 pub use crate::{
@@ -144,6 +145,10 @@ pub use crate::{
         patterns_from_path, patterns_from_reader, patterns_from_stdin,
     },
     process::{CommandError, CommandReader, CommandReaderBuilder},
+    snippet::{
+        context_window, dedup_preserve_order, normalize_line_endings,
+        resolve_pattern_file, truncate_preview,
+    },
     wtr::{
         StandardStream, stdout, stdout_buffered_block, stdout_buffered_line,
     },
