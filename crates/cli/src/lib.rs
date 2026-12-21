@@ -123,6 +123,7 @@ tells the user how to fix the problem.
 
 #![deny(missing_docs)]
 
+mod cache_index;
 mod decompress;
 mod escape;
 mod hostname;
@@ -132,6 +133,10 @@ mod process;
 mod wtr;
 
 pub use crate::{
+    cache_index::{
+        CacheIndex, atomic_write_bytes, merge_config_flags,
+        read_bounded_chunk, run_preprocessor,
+    },
     decompress::{
         DecompressionMatcher, DecompressionMatcherBuilder,
         DecompressionReader, DecompressionReaderBuilder, resolve_binary,
