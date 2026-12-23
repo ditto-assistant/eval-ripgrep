@@ -143,6 +143,7 @@ pub use crate::glob::{Glob, GlobBuilder, GlobMatcher};
 mod fnv;
 mod glob;
 mod pathutil;
+mod rule_cache;
 
 #[cfg(feature = "serde1")]
 mod serde_impl;
