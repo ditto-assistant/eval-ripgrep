@@ -98,6 +98,9 @@ pub use crate::{
 #[macro_use]
 mod macros;
 
+/// Context window utilities for buffered line matching.
+pub mod context_window;
+
 mod line_buffer;
 mod lines;
 mod searcher;
