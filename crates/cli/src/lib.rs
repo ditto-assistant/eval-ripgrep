@@ -123,6 +123,7 @@ tells the user how to fix the problem.
 
 #![deny(missing_docs)]
 
+mod batch;
 mod decompress;
 mod escape;
 mod hostname;
@@ -132,6 +133,10 @@ mod process;
 mod wtr;
 
 pub use crate::{
+    batch::{
+        extract_line_window, format_match_count, normalize_extension,
+        resolve_batch_output_path, truncate_preview,
+    },
     decompress::{
         DecompressionMatcher, DecompressionMatcherBuilder,
         DecompressionReader, DecompressionReaderBuilder, resolve_binary,
