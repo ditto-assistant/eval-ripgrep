@@ -60,6 +60,7 @@ pub mod gitignore;
 mod incremental;
 pub mod overrides;
 mod pathutil;
+pub mod rule_budget;
 pub mod types;
 mod walk;
 
