@@ -62,6 +62,10 @@ assert_eq!(output, expected);
 
 pub use crate::{
     color::{ColorError, ColorSpecs, UserColorSpec, default_color_specs},
+    excerpt::{
+        SharedBudget, clamp_max_columns, truncate_excerpt, visual_width,
+        window_range,
+    },
     hyperlink::{
         HyperlinkAlias, HyperlinkConfig, HyperlinkEnvironment,
         HyperlinkFormat, HyperlinkFormatError, hyperlink_aliases,
@@ -92,6 +96,7 @@ mod macros;
 
 mod color;
 mod counter;
+mod excerpt;
 mod hyperlink;
 #[cfg(feature = "serde")]
 mod json;
